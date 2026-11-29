@@ -109,7 +109,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-11-28** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-11-29** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
@@ -117,17 +117,17 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 |---|---|---|---|---|
 | 1 | debpalash/VoiceStudio | 1022.0 | 0.44 | 爆发且健康 |
 | 2 | ifixai-ai/iFixAi | 267.0 | 0.71 | 爆发且健康 |
-| 3 | every-app/open-seo | 139.5 | 0.64 | 爆发且健康 |
-| 4 | t8y2/dbx | 124.5 | 1.0 | 爆发但issue积压 |
-| 5 | NVIDIA/SkillSpector | 116.0 | 1.14 | 爆发且健康 |
+| 3 | every-app/open-seo | 139.0 | 0.72 | 爆发且健康 |
+| 4 | t8y2/dbx | 124.0 | 0.6 | 爆发但issue积压 |
+| 5 | NVIDIA/SkillSpector | 119.25 | 1.04 | 爆发且健康 |
 
 ### ⚠️ 积压比榜（open issues / stars）
 
 | # | 仓库 | 积压比 | open issues | stars |
 |---|---|---|---|---|
-| 1 | maximhq/bifrost | 16.60% | 1670 | 10061 |
-| 2 | BasedHardware/omi | 10.14% | 1424 | 14046 |
-| 3 | pydantic/pydantic-ai | 10.07% | 2158 | 21426 |
+| 1 | maximhq/bifrost | 16.62% | 1679 | 10100 |
+| 2 | pydantic/pydantic-ai | 10.26% | 2200 | 21440 |
+| 3 | BasedHardware/omi | 10.14% | 1424 | 14046 |
 | 4 | aden-hive/hive | 9.97% | 1115 | 11186 |
 | 5 | langchain4j/langchain4j | 9.03% | 1215 | 13454 |
 
@@ -148,7 +148,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-11-28** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-11-29** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
@@ -156,7 +156,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | lidge-jun/opencodex | **100.0** | 优质 | 45.0 | 4.2h | 0.50% |
 | 3 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.1h | 0.33% |
 | 4 | semantica-agi/semantica | **99.4** | 优质 | 24.25 | 8.3h | 0.96% |
-| 5 | oblien/openship | **98.5** | 优质 | 16.75 | 11.9h | 1.19% |
+| 5 | jlcodes99/cockpit-tools | **99.3** | 优质 | 38.75 | 8.8h | 0.17% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
