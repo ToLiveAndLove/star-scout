@@ -1,24 +1,7 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "top_n": 5,
   "items": [
-    {
-      "full_name": "MemTensor/MemOS",
-      "score": 100.0,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 1.0,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 12527,
-      "open_issues": 124,
-      "issue_ratio": 0.0099,
-      "resp_hours": 0.0,
-      "resp_samples": 76,
-      "stars_per_day": 14.25
-    },
     {
       "full_name": "lidge-jun/opencodex",
       "score": 100.0,
@@ -29,12 +12,29 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 18780,
-      "open_issues": 93,
-      "issue_ratio": 0.005,
+      "stars": 18802,
+      "open_issues": 119,
+      "issue_ratio": 0.0063,
       "resp_hours": 4.2,
       "resp_samples": 17,
-      "stars_per_day": 45.0
+      "stars_per_day": 44.0
+    },
+    {
+      "full_name": "MemTensor/MemOS",
+      "score": 100.0,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 1.0,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 12542,
+      "open_issues": 114,
+      "issue_ratio": 0.0091,
+      "resp_hours": 0.0,
+      "resp_samples": 76,
+      "stars_per_day": 14.0
     },
     {
       "full_name": "The-PR-Agent/pr-agent",
@@ -46,29 +46,12 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 16736,
-      "open_issues": 55,
-      "issue_ratio": 0.0033,
+      "stars": 16765,
+      "open_issues": 57,
+      "issue_ratio": 0.0034,
       "resp_hours": 2.1,
       "resp_samples": 61,
       "stars_per_day": 18.0
-    },
-    {
-      "full_name": "semantica-agi/semantica",
-      "score": 99.4,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.981,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 14875,
-      "open_issues": 143,
-      "issue_ratio": 0.0096,
-      "resp_hours": 8.3,
-      "resp_samples": 58,
-      "stars_per_day": 24.25
     },
     {
       "full_name": "jlcodes99/cockpit-tools",
@@ -86,27 +69,27 @@
       "resp_hours": 8.8,
       "resp_samples": 33,
       "stars_per_day": 38.75
+    },
+    {
+      "full_name": "semantica-agi/semantica",
+      "score": 99.2,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 0.972,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 14907,
+      "open_issues": 144,
+      "issue_ratio": 0.0097,
+      "resp_hours": 9.4,
+      "resp_samples": 59,
+      "stars_per_day": 23.5
     }
   ],
   "all": [
     {
-      "full_name": "MemTensor/MemOS",
-      "score": 100.0,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 1.0,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 12527,
-      "open_issues": 124,
-      "issue_ratio": 0.0099,
-      "resp_hours": 0.0,
-      "resp_samples": 76,
-      "stars_per_day": 14.25
-    },
-    {
       "full_name": "lidge-jun/opencodex",
       "score": 100.0,
       "grade": "优质",
@@ -116,12 +99,29 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 18780,
-      "open_issues": 93,
-      "issue_ratio": 0.005,
+      "stars": 18802,
+      "open_issues": 119,
+      "issue_ratio": 0.0063,
       "resp_hours": 4.2,
       "resp_samples": 17,
-      "stars_per_day": 45.0
+      "stars_per_day": 44.0
+    },
+    {
+      "full_name": "MemTensor/MemOS",
+      "score": 100.0,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 1.0,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 12542,
+      "open_issues": 114,
+      "issue_ratio": 0.0091,
+      "resp_hours": 0.0,
+      "resp_samples": 76,
+      "stars_per_day": 14.0
     },
     {
       "full_name": "The-PR-Agent/pr-agent",
@@ -133,29 +133,12 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 16736,
-      "open_issues": 55,
-      "issue_ratio": 0.0033,
+      "stars": 16765,
+      "open_issues": 57,
+      "issue_ratio": 0.0034,
       "resp_hours": 2.1,
       "resp_samples": 61,
       "stars_per_day": 18.0
-    },
-    {
-      "full_name": "semantica-agi/semantica",
-      "score": 99.4,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.981,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 14875,
-      "open_issues": 143,
-      "issue_ratio": 0.0096,
-      "resp_hours": 8.3,
-      "resp_samples": 58,
-      "stars_per_day": 24.25
     },
     {
       "full_name": "jlcodes99/cockpit-tools",
@@ -173,6 +156,23 @@
       "resp_hours": 8.8,
       "resp_samples": 33,
       "stars_per_day": 38.75
+    },
+    {
+      "full_name": "semantica-agi/semantica",
+      "score": 99.2,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 0.972,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 14907,
+      "open_issues": 144,
+      "issue_ratio": 0.0097,
+      "resp_hours": 9.4,
+      "resp_samples": 59,
+      "stars_per_day": 23.5
     },
     {
       "full_name": "NVIDIA/SkillSpector",
@@ -192,38 +192,38 @@
       "stars_per_day": 119.25
     },
     {
-      "full_name": "oblien/openship",
-      "score": 98.5,
+      "full_name": "debpalash/VoiceStudio",
+      "score": 98.3,
       "grade": "优质",
       "breakdown": {
         "growth": 1.0,
-        "responsiveness": 0.951,
-        "issue_health": 1.0,
+        "responsiveness": 1.0,
+        "issue_health": 0.917,
         "quality": 1.0
       },
-      "stars": 15408,
-      "open_issues": 183,
-      "issue_ratio": 0.0119,
-      "resp_hours": 11.9,
-      "resp_samples": 24,
-      "stars_per_day": 16.75
+      "stars": 120592,
+      "open_issues": 25,
+      "issue_ratio": 0.0002,
+      "resp_hours": 4.8,
+      "resp_samples": 63,
+      "stars_per_day": 1015.0
     },
     {
-      "full_name": "mrexodia/ida-pro-mcp",
-      "score": 98.1,
+      "full_name": "oblien/openship",
+      "score": 98.0,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.925,
-        "responsiveness": 1.0,
+        "growth": 1.0,
+        "responsiveness": 0.934,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 13607,
-      "open_issues": 59,
-      "issue_ratio": 0.0043,
-      "resp_hours": 3.9,
-      "resp_samples": 29,
-      "stars_per_day": 19.0
+      "stars": 15416,
+      "open_issues": 188,
+      "issue_ratio": 0.0122,
+      "resp_hours": 13.9,
+      "resp_samples": 25,
+      "stars_per_day": 16.5
     },
     {
       "full_name": "earthtojake/text-to-cad",
@@ -235,12 +235,29 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 27647,
-      "open_issues": 41,
+      "stars": 27843,
+      "open_issues": 43,
       "issue_ratio": 0.0015,
       "resp_hours": 14.1,
       "resp_samples": 82,
-      "stars_per_day": 104.0
+      "stars_per_day": 101.75
+    },
+    {
+      "full_name": "mrexodia/ida-pro-mcp",
+      "score": 97.9,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.917,
+        "responsiveness": 1.0,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 13638,
+      "open_issues": 59,
+      "issue_ratio": 0.0043,
+      "resp_hours": 3.9,
+      "resp_samples": 29,
+      "stars_per_day": 19.0
     },
     {
       "full_name": "NanmiCoder/cc-haha",
@@ -294,23 +311,6 @@
       "stars_per_day": 8.5
     },
     {
-      "full_name": "altic-dev/FluidVoice",
-      "score": 96.0,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.867,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 13340,
-      "open_issues": 122,
-      "issue_ratio": 0.0091,
-      "resp_hours": 22.0,
-      "resp_samples": 65,
-      "stars_per_day": 21.75
-    },
-    {
       "full_name": "xbtlin/ai-berkshire",
       "score": 95.3,
       "grade": "优质",
@@ -328,6 +328,23 @@
       "stars_per_day": 13.0
     },
     {
+      "full_name": "altic-dev/FluidVoice",
+      "score": 95.1,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 0.838,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 13377,
+      "open_issues": 125,
+      "issue_ratio": 0.0093,
+      "resp_hours": 26.4,
+      "resp_samples": 60,
+      "stars_per_day": 21.5
+    },
+    {
       "full_name": "e2b-dev/E2B",
       "score": 94.2,
       "grade": "优质",
@@ -337,9 +354,9 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 15044,
-      "open_issues": 142,
-      "issue_ratio": 0.0094,
+      "stars": 15071,
+      "open_issues": 146,
+      "issue_ratio": 0.0097,
       "resp_hours": 32.6,
       "resp_samples": 38,
       "stars_per_day": 15.5
@@ -482,20 +499,20 @@
     },
     {
       "full_name": "dataelement/bisheng",
-      "score": 90.6,
+      "score": 91.0,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.625,
+        "growth": 0.64,
         "responsiveness": 1.0,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 12451,
-      "open_issues": 42,
-      "issue_ratio": 0.0034,
+      "stars": 12462,
+      "open_issues": 41,
+      "issue_ratio": 0.0033,
       "resp_hours": 6.0,
       "resp_samples": 11,
-      "stars_per_day": 3.75
+      "stars_per_day": 4.0
     },
     {
       "full_name": "t8y2/dbx",
@@ -516,37 +533,20 @@
     },
     {
       "full_name": "superset-sh/superset",
-      "score": 90.5,
+      "score": 90.2,
       "grade": "优质",
       "breakdown": {
         "growth": 1.0,
-        "responsiveness": 1.0,
+        "responsiveness": 0.99,
         "issue_health": 0.525,
         "quality": 1.0
       },
-      "stars": 16876,
-      "open_issues": 1289,
-      "issue_ratio": 0.0764,
-      "resp_hours": 4.7,
-      "resp_samples": 8,
-      "stars_per_day": 34.5
-    },
-    {
-      "full_name": "debpalash/VoiceStudio",
-      "score": 90.3,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 1.0,
-        "issue_health": 0.517,
-        "quality": 1.0
-      },
-      "stars": 119527,
-      "open_issues": 1,
-      "issue_ratio": 0.0,
-      "resp_hours": 4.8,
-      "resp_samples": 63,
-      "stars_per_day": 1022.0
+      "stars": 16976,
+      "open_issues": 1315,
+      "issue_ratio": 0.0775,
+      "resp_hours": 7.2,
+      "resp_samples": 9,
+      "stars_per_day": 34.75
     },
     {
       "full_name": "HBAI-Ltd/Toonflow-app",
@@ -554,16 +554,33 @@
       "grade": "优质",
       "breakdown": {
         "growth": 1.0,
-        "responsiveness": 0.968,
+        "responsiveness": 0.967,
         "issue_health": 0.533,
         "quality": 1.0
       },
       "stars": 23186,
       "open_issues": 2,
       "issue_ratio": 0.0001,
-      "resp_hours": 9.9,
-      "resp_samples": 130,
+      "resp_hours": 10.0,
+      "resp_samples": 129,
       "stars_per_day": 84.75
+    },
+    {
+      "full_name": "cocoindex-io/cocoindex",
+      "score": 89.6,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.7,
+        "responsiveness": 0.903,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 11952,
+      "open_issues": 112,
+      "issue_ratio": 0.0094,
+      "resp_hours": 17.6,
+      "resp_samples": 32,
+      "stars_per_day": 5.0
     },
     {
       "full_name": "huggingface/speech-to-speech",
@@ -575,9 +592,9 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 13809,
-      "open_issues": 78,
-      "issue_ratio": 0.0056,
+      "stars": 13817,
+      "open_issues": 88,
+      "issue_ratio": 0.0064,
       "resp_hours": 37.5,
       "resp_samples": 43,
       "stars_per_day": 7.5
@@ -592,29 +609,12 @@
         "issue_health": 0.525,
         "quality": 1.0
       },
-      "stars": 12500,
-      "open_issues": 1032,
-      "issue_ratio": 0.0826,
-      "resp_hours": 2.6,
-      "resp_samples": 61,
+      "stars": 12526,
+      "open_issues": 1022,
+      "issue_ratio": 0.0816,
+      "resp_hours": 2.7,
+      "resp_samples": 62,
       "stars_per_day": 9.0
-    },
-    {
-      "full_name": "ifixai-ai/iFixAi",
-      "score": 88.9,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.754,
-        "issue_health": 0.817,
-        "quality": 1.0
-      },
-      "stars": 47779,
-      "open_issues": 19,
-      "issue_ratio": 0.0004,
-      "resp_hours": 35.5,
-      "resp_samples": 7,
-      "stars_per_day": 267.0
     },
     {
       "full_name": "osaurus-ai/osaurus",
@@ -632,23 +632,6 @@
       "resp_hours": 4.5,
       "resp_samples": 50,
       "stars_per_day": 4.25
-    },
-    {
-      "full_name": "cocoindex-io/cocoindex",
-      "score": 88.8,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.7,
-        "responsiveness": 0.878,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 11944,
-      "open_issues": 110,
-      "issue_ratio": 0.0092,
-      "resp_hours": 20.6,
-      "resp_samples": 31,
-      "stars_per_day": 5.0
     },
     {
       "full_name": "1jehuang/jcode",
@@ -711,12 +694,12 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 14524,
-      "open_issues": 177,
-      "issue_ratio": 0.0122,
+      "stars": 14540,
+      "open_issues": 189,
+      "issue_ratio": 0.013,
       "resp_hours": 72.6,
       "resp_samples": 40,
-      "stars_per_day": 11.5
+      "stars_per_day": 11.25
     },
     {
       "full_name": "elie222/inbox-zero",
@@ -728,9 +711,9 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 13145,
-      "open_issues": 137,
-      "issue_ratio": 0.0104,
+      "stars": 13166,
+      "open_issues": 141,
+      "issue_ratio": 0.0107,
       "resp_hours": 52.4,
       "resp_samples": 6,
       "stars_per_day": 9.0
@@ -742,14 +725,31 @@
       "breakdown": {
         "growth": 0.76,
         "responsiveness": 0.954,
-        "issue_health": 0.766,
+        "issue_health": 0.765,
         "quality": 1.0
       },
-      "stars": 13834,
-      "open_issues": 722,
-      "issue_ratio": 0.0522,
+      "stars": 13845,
+      "open_issues": 725,
+      "issue_ratio": 0.0524,
       "resp_hours": 11.5,
-      "resp_samples": 126,
+      "resp_samples": 124,
+      "stars_per_day": 6.0
+    },
+    {
+      "full_name": "palmier-io/palmier-pro",
+      "score": 87.3,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.76,
+        "responsiveness": 0.777,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 14825,
+      "open_issues": 108,
+      "issue_ratio": 0.0073,
+      "resp_hours": 38.0,
+      "resp_samples": 11,
       "stars_per_day": 6.0
     },
     {
@@ -770,36 +770,19 @@
       "stars_per_day": 1.5
     },
     {
-      "full_name": "cloudwego/eino",
+      "full_name": "livekit/agents",
       "score": 87.1,
       "grade": "优质",
       "breakdown": {
         "growth": 1.0,
-        "responsiveness": 0.571,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 13736,
-      "open_issues": 354,
-      "issue_ratio": 0.0258,
-      "resp_hours": 86.0,
-      "resp_samples": 24,
-      "stars_per_day": 10.0
-    },
-    {
-      "full_name": "livekit/agents",
-      "score": 87.0,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.882,
+        "responsiveness": 0.888,
         "issue_health": 0.525,
         "quality": 1.0
       },
-      "stars": 15380,
-      "open_issues": 1036,
-      "issue_ratio": 0.0674,
-      "resp_hours": 20.1,
+      "stars": 15412,
+      "open_issues": 1051,
+      "issue_ratio": 0.0682,
+      "resp_hours": 19.4,
       "resp_samples": 62,
       "stars_per_day": 15.0
     },
@@ -838,21 +821,21 @@
       "stars_per_day": 18.5
     },
     {
-      "full_name": "puckeditor/puck",
+      "full_name": "cloudwego/eino",
       "score": 86.5,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.76,
-        "responsiveness": 0.748,
+        "growth": 1.0,
+        "responsiveness": 0.551,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 13779,
-      "open_issues": 198,
-      "issue_ratio": 0.0144,
-      "resp_hours": 43.5,
-      "resp_samples": 46,
-      "stars_per_day": 6.0
+      "stars": 13749,
+      "open_issues": 357,
+      "issue_ratio": 0.026,
+      "resp_hours": 95.6,
+      "resp_samples": 25,
+      "stars_per_day": 10.0
     },
     {
       "full_name": "Canner/WrenAI",
@@ -872,6 +855,23 @@
       "stars_per_day": 9.75
     },
     {
+      "full_name": "ifixai-ai/iFixAi",
+      "score": 86.3,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 0.754,
+        "issue_health": 0.683,
+        "quality": 1.0
+      },
+      "stars": 47655,
+      "open_issues": 11,
+      "issue_ratio": 0.0002,
+      "resp_hours": 35.5,
+      "resp_samples": 7,
+      "stars_per_day": 263.0
+    },
+    {
       "full_name": "maximhq/bifrost",
       "score": 86.1,
       "grade": "优质",
@@ -889,16 +889,33 @@
       "stars_per_day": 26.0
     },
     {
-      "full_name": "linyqh/NarratoAI",
+      "full_name": "puckeditor/puck",
       "score": 85.7,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.781,
+        "growth": 0.745,
+        "responsiveness": 0.734,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 13787,
+      "open_issues": 198,
+      "issue_ratio": 0.0144,
+      "resp_hours": 46.2,
+      "resp_samples": 45,
+      "stars_per_day": 5.75
+    },
+    {
+      "full_name": "linyqh/NarratoAI",
+      "score": 85.5,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.774,
         "responsiveness": 0.927,
         "issue_health": 0.667,
         "quality": 1.0
       },
-      "stars": 11955,
+      "stars": 11978,
       "open_issues": 10,
       "issue_ratio": 0.0008,
       "resp_hours": 14.8,
@@ -907,10 +924,10 @@
     },
     {
       "full_name": "MemoriLabs/Memori",
-      "score": 85.6,
+      "score": 85.4,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.623,
+        "growth": 0.615,
         "responsiveness": 0.835,
         "issue_health": 1.0,
         "quality": 1.0
@@ -921,23 +938,6 @@
       "resp_hours": 26.8,
       "resp_samples": 14,
       "stars_per_day": 13.75
-    },
-    {
-      "full_name": "zoicware/RemoveWindowsAI",
-      "score": 85.1,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.699,
-        "responsiveness": 1.0,
-        "issue_health": 0.633,
-        "quality": 1.0
-      },
-      "stars": 13595,
-      "open_issues": 8,
-      "issue_ratio": 0.0006,
-      "resp_hours": 0.8,
-      "resp_samples": 46,
-      "stars_per_day": 8.0
     },
     {
       "full_name": "img2threejs/img2threejs",
@@ -955,6 +955,23 @@
       "resp_hours": 120.5,
       "resp_samples": 7,
       "stars_per_day": 66.5
+    },
+    {
+      "full_name": "zoicware/RemoveWindowsAI",
+      "score": 84.9,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.691,
+        "responsiveness": 1.0,
+        "issue_health": 0.633,
+        "quality": 1.0
+      },
+      "stars": 13595,
+      "open_issues": 8,
+      "issue_ratio": 0.0006,
+      "resp_hours": 0.8,
+      "resp_samples": 46,
+      "stars_per_day": 8.0
     },
     {
       "full_name": "logancyang/obsidian-copilot",
@@ -1009,15 +1026,15 @@
     },
     {
       "full_name": "InsForge/InsForge",
-      "score": 84.0,
+      "score": 83.8,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.7,
+        "growth": 0.692,
         "responsiveness": 0.716,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 13377,
+      "stars": 13378,
       "open_issues": 280,
       "issue_ratio": 0.0209,
       "resp_hours": 49.7,
@@ -1042,40 +1059,6 @@
       "stars_per_day": 5.25
     },
     {
-      "full_name": "palmier-io/palmier-pro",
-      "score": 83.3,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.76,
-        "responsiveness": 0.643,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 14818,
-      "open_issues": 108,
-      "issue_ratio": 0.0073,
-      "resp_hours": 63.8,
-      "resp_samples": 10,
-      "stars_per_day": 6.0
-    },
-    {
-      "full_name": "axolotl-ai-cloud/axolotl",
-      "score": 82.7,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.595,
-        "responsiveness": 0.762,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 12754,
-      "open_issues": 263,
-      "issue_ratio": 0.0206,
-      "resp_hours": 40.8,
-      "resp_samples": 23,
-      "stars_per_day": 3.25
-    },
-    {
       "full_name": "yc-software/qm",
       "score": 82.5,
       "grade": "优质",
@@ -1093,11 +1076,28 @@
       "stars_per_day": 10.5
     },
     {
-      "full_name": "microsoft/mcp-for-beginners",
-      "score": 81.6,
+      "full_name": "axolotl-ai-cloud/axolotl",
+      "score": 82.4,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.782,
+        "growth": 0.58,
+        "responsiveness": 0.762,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 12758,
+      "open_issues": 264,
+      "issue_ratio": 0.0207,
+      "resp_hours": 40.8,
+      "resp_samples": 23,
+      "stars_per_day": 3.0
+    },
+    {
+      "full_name": "microsoft/mcp-for-beginners",
+      "score": 81.4,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.775,
         "responsiveness": 0.567,
         "issue_health": 1.0,
         "quality": 1.0
@@ -1162,17 +1162,17 @@
     },
     {
       "full_name": "CoplayDev/unity-mcp",
-      "score": 80.9,
+      "score": 80.8,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.962,
+        "growth": 0.955,
         "responsiveness": 0.396,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 16247,
-      "open_issues": 134,
-      "issue_ratio": 0.0082,
+      "stars": 16296,
+      "open_issues": 135,
+      "issue_ratio": 0.0083,
       "resp_hours": 178.3,
       "resp_samples": 27,
       "stars_per_day": 26.5
@@ -1212,11 +1212,28 @@
       "stars_per_day": 84.0
     },
     {
-      "full_name": "RyanCodrai/turbovec",
+      "full_name": "EverMind-AI/EverOS",
       "score": 80.3,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.308,
+        "growth": 1.0,
+        "responsiveness": 0.342,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 14032,
+      "open_issues": 58,
+      "issue_ratio": 0.0041,
+      "resp_hours": 327.6,
+      "resp_samples": 50,
+      "stars_per_day": 15.0
+    },
+    {
+      "full_name": "RyanCodrai/turbovec",
+      "score": 80.1,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.3,
         "responsiveness": 0.977,
         "issue_health": 0.917,
         "quality": 1.0
@@ -1227,23 +1244,6 @@
       "resp_hours": 8.8,
       "resp_samples": 8,
       "stars_per_day": 4.25
-    },
-    {
-      "full_name": "EverMind-AI/EverOS",
-      "score": 80.1,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.338,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 14018,
-      "open_issues": 55,
-      "issue_ratio": 0.0039,
-      "resp_hours": 339.1,
-      "resp_samples": 49,
-      "stars_per_day": 15.5
     },
     {
       "full_name": "rowboatlabs/rowboat",
@@ -1261,6 +1261,23 @@
       "resp_hours": 73.4,
       "resp_samples": 26,
       "stars_per_day": 4.75
+    },
+    {
+      "full_name": "OpenByteInc/QuantDinger",
+      "score": 80.0,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 1.0,
+        "responsiveness": 0.335,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 14099,
+      "open_issues": 40,
+      "issue_ratio": 0.0028,
+      "resp_hours": 348.6,
+      "resp_samples": 60,
+      "stars_per_day": 27.5
     },
     {
       "full_name": "xpzouying/xiaohongshu-mcp",
@@ -1297,38 +1314,38 @@
       "stars_per_day": 31.0
     },
     {
-      "full_name": "coroot/coroot",
+      "full_name": "codexu/note-gen",
       "score": 79.6,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.437,
+        "growth": 0.61,
+        "responsiveness": 0.645,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 13084,
+      "open_issues": 97,
+      "issue_ratio": 0.0074,
+      "resp_hours": 63.4,
+      "resp_samples": 44,
+      "stars_per_day": 3.5
+    },
+    {
+      "full_name": "coroot/coroot",
+      "score": 79.4,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.43,
         "responsiveness": 0.809,
         "issue_health": 1.0,
         "quality": 0.976
       },
-      "stars": 8036,
-      "open_issues": 147,
-      "issue_ratio": 0.0183,
+      "stars": 8041,
+      "open_issues": 148,
+      "issue_ratio": 0.0184,
       "resp_hours": 31.9,
       "resp_samples": 28,
       "stars_per_day": 1.0
-    },
-    {
-      "full_name": "codexu/note-gen",
-      "score": 79.3,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.61,
-        "responsiveness": 0.636,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 13069,
-      "open_issues": 94,
-      "issue_ratio": 0.0072,
-      "resp_hours": 65.0,
-      "resp_samples": 43,
-      "stars_per_day": 3.5
     },
     {
       "full_name": "camel-ai/camel",
@@ -1374,46 +1391,12 @@
         "issue_health": 0.525,
         "quality": 1.0
       },
-      "stars": 13454,
-      "open_issues": 1215,
-      "issue_ratio": 0.0903,
+      "stars": 13458,
+      "open_issues": 1227,
+      "issue_ratio": 0.0912,
       "resp_hours": 23.7,
-      "resp_samples": 37,
+      "resp_samples": 36,
       "stars_per_day": 5.0
-    },
-    {
-      "full_name": "OpenByteInc/QuantDinger",
-      "score": 78.4,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 1.0,
-        "responsiveness": 0.28,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 14040,
-      "open_issues": 41,
-      "issue_ratio": 0.0029,
-      "resp_hours": 500.3,
-      "resp_samples": 57,
-      "stars_per_day": 27.5
-    },
-    {
-      "full_name": "microsoft/agent-framework",
-      "score": 78.2,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.947,
-        "responsiveness": 0.615,
-        "issue_health": 0.552,
-        "quality": 1.0
-      },
-      "stars": 14701,
-      "open_issues": 934,
-      "issue_ratio": 0.0635,
-      "resp_hours": 10.9,
-      "resp_samples": 2,
-      "stars_per_day": 17.0
     },
     {
       "full_name": "walkinglabs/learn-harness-engineering",
@@ -1433,6 +1416,23 @@
       "stars_per_day": 90.75
     },
     {
+      "full_name": "microsoft/agent-framework",
+      "score": 78.0,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.94,
+        "responsiveness": 0.615,
+        "issue_health": 0.552,
+        "quality": 1.0
+      },
+      "stars": 14701,
+      "open_issues": 934,
+      "issue_ratio": 0.0635,
+      "resp_hours": 10.9,
+      "resp_samples": 2,
+      "stars_per_day": 17.0
+    },
+    {
       "full_name": "googleapis/mcp-toolbox",
       "score": 77.6,
       "grade": "优质",
@@ -1447,23 +1447,6 @@
       "issue_ratio": 0.027,
       "resp_hours": 158.8,
       "resp_samples": 66,
-      "stars_per_day": 7.0
-    },
-    {
-      "full_name": "AsyncFuncAI/deepwiki-open",
-      "score": 77.5,
-      "grade": "优质",
-      "breakdown": {
-        "growth": 0.82,
-        "responsiveness": 0.4,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 18515,
-      "open_issues": 290,
-      "issue_ratio": 0.0157,
-      "resp_hours": 168.2,
-      "resp_samples": 17,
       "stars_per_day": 7.0
     },
     {
@@ -1493,19 +1476,19 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 17186,
-      "open_issues": 67,
-      "issue_ratio": 0.0039,
+      "stars": 17210,
+      "open_issues": 63,
+      "issue_ratio": 0.0037,
       "resp_hours": 653.3,
       "resp_samples": 81,
-      "stars_per_day": 16.5
+      "stars_per_day": 14.25
     },
     {
       "full_name": "EricLBuehler/mistral.rs",
-      "score": 76.5,
+      "score": 76.3,
       "grade": "优质",
       "breakdown": {
-        "growth": 0.55,
+        "growth": 0.542,
         "responsiveness": 0.692,
         "issue_health": 0.88,
         "quality": 0.974
@@ -1527,7 +1510,7 @@
         "issue_health": 0.5,
         "quality": 1.0
       },
-      "stars": 12086,
+      "stars": 12101,
       "open_issues": 0,
       "issue_ratio": 0.0,
       "resp_hours": 85.6,
@@ -1550,6 +1533,23 @@
       "resp_hours": 107.1,
       "resp_samples": 18,
       "stars_per_day": 5.0
+    },
+    {
+      "full_name": "AsyncFuncAI/deepwiki-open",
+      "score": 75.3,
+      "grade": "优质",
+      "breakdown": {
+        "growth": 0.82,
+        "responsiveness": 0.327,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 18527,
+      "open_issues": 291,
+      "issue_ratio": 0.0157,
+      "resp_hours": 370.5,
+      "resp_samples": 16,
+      "stars_per_day": 7.0
     },
     {
       "full_name": "yusufkaraaslan/Skill_Seekers",
@@ -1578,29 +1578,12 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 15005,
+      "stars": 15016,
       "open_issues": 143,
       "issue_ratio": 0.0095,
       "resp_hours": 110.6,
       "resp_samples": 31,
       "stars_per_day": 9.5
-    },
-    {
-      "full_name": "nanobrowser/nanobrowser",
-      "score": 74.2,
-      "grade": "较活跃",
-      "breakdown": {
-        "growth": 0.79,
-        "responsiveness": 0.314,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 14418,
-      "open_issues": 64,
-      "issue_ratio": 0.0044,
-      "resp_hours": 405.4,
-      "resp_samples": 18,
-      "stars_per_day": 6.5
     },
     {
       "full_name": "datawhalechina/easy-vibe",
@@ -1646,41 +1629,58 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 11247,
-      "open_issues": 272,
-      "issue_ratio": 0.0242,
+      "stars": 11251,
+      "open_issues": 273,
+      "issue_ratio": 0.0243,
       "resp_hours": 102.7,
       "resp_samples": 3,
       "stars_per_day": 2.0
     },
     {
-      "full_name": "XiaomiMiMo/MiMo-Code",
-      "score": 72.6,
+      "full_name": "nanobrowser/nanobrowser",
+      "score": 73.4,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.775,
+        "growth": 0.805,
+        "responsiveness": 0.276,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 14437,
+      "open_issues": 65,
+      "issue_ratio": 0.0045,
+      "resp_hours": 511.5,
+      "resp_samples": 19,
+      "stars_per_day": 6.75
+    },
+    {
+      "full_name": "XiaomiMiMo/MiMo-Code",
+      "score": 72.2,
+      "grade": "较活跃",
+      "breakdown": {
+        "growth": 0.76,
         "responsiveness": 0.591,
         "issue_health": 0.525,
         "quality": 1.0
       },
-      "stars": 13800,
-      "open_issues": 1207,
-      "issue_ratio": 0.0875,
+      "stars": 13798,
+      "open_issues": 1210,
+      "issue_ratio": 0.0877,
       "resp_hours": 76.2,
       "resp_samples": 41,
-      "stars_per_day": 6.25
+      "stars_per_day": 6.0
     },
     {
       "full_name": "nidhinjs/prompt-master",
-      "score": 72.4,
+      "score": 72.2,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.766,
+        "growth": 0.758,
         "responsiveness": 0.274,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 16393,
+      "stars": 16462,
       "open_issues": 33,
       "issue_ratio": 0.002,
       "resp_hours": 746.9,
@@ -1688,28 +1688,11 @@
       "stars_per_day": 43.5
     },
     {
-      "full_name": "StarTrail-org/LEANN",
-      "score": 72.0,
-      "grade": "较活跃",
-      "breakdown": {
-        "growth": 0.535,
-        "responsiveness": 0.454,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 13844,
-      "open_issues": 54,
-      "issue_ratio": 0.0039,
-      "resp_hours": 142.1,
-      "resp_samples": 12,
-      "stars_per_day": 2.25
-    },
-    {
       "full_name": "2FastLabs/agent-squad",
-      "score": 71.8,
+      "score": 71.6,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.347,
+        "growth": 0.339,
         "responsiveness": 0.625,
         "issue_health": 1.0,
         "quality": 0.973
@@ -1722,16 +1705,50 @@
       "stars_per_day": 0.5
     },
     {
-      "full_name": "fathah/hermes-desktop",
+      "full_name": "StarTrail-org/LEANN",
+      "score": 71.6,
+      "grade": "较活跃",
+      "breakdown": {
+        "growth": 0.52,
+        "responsiveness": 0.454,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 13846,
+      "open_issues": 48,
+      "issue_ratio": 0.0035,
+      "resp_hours": 142.1,
+      "resp_samples": 12,
+      "stars_per_day": 2.0
+    },
+    {
+      "full_name": "simonw/llm",
       "score": 71.2,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.76,
+        "growth": 0.7,
+        "responsiveness": 0.559,
+        "issue_health": 0.595,
+        "quality": 1.0
+      },
+      "stars": 12871,
+      "open_issues": 831,
+      "issue_ratio": 0.0646,
+      "resp_hours": 91.9,
+      "resp_samples": 17,
+      "stars_per_day": 5.0
+    },
+    {
+      "full_name": "fathah/hermes-desktop",
+      "score": 71.0,
+      "grade": "较活跃",
+      "breakdown": {
+        "growth": 0.752,
         "responsiveness": 0.239,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 14647,
+      "stars": 14660,
       "open_issues": 342,
       "issue_ratio": 0.0233,
       "resp_hours": 613.7,
@@ -1756,38 +1773,21 @@
       "stars_per_day": 2.75
     },
     {
-      "full_name": "simonw/llm",
-      "score": 70.8,
-      "grade": "较活跃",
-      "breakdown": {
-        "growth": 0.685,
-        "responsiveness": 0.559,
-        "issue_health": 0.596,
-        "quality": 1.0
-      },
-      "stars": 12850,
-      "open_issues": 829,
-      "issue_ratio": 0.0645,
-      "resp_hours": 91.9,
-      "resp_samples": 17,
-      "stars_per_day": 4.75
-    },
-    {
       "full_name": "NoFxAiOS/nofx",
-      "score": 70.0,
+      "score": 69.5,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.639,
+        "growth": 0.617,
         "responsiveness": 0.403,
         "issue_health": 0.849,
         "quality": 1.0
       },
-      "stars": 13356,
+      "stars": 13363,
       "open_issues": 522,
       "issue_ratio": 0.0391,
       "resp_hours": 166.6,
       "resp_samples": 39,
-      "stars_per_day": 6.25
+      "stars_per_day": 6.0
     },
     {
       "full_name": "EmbraceAGI/awesome-chatgpt-zh",
@@ -1799,29 +1799,12 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 11884,
-      "open_issues": 87,
-      "issue_ratio": 0.0073,
+      "stars": 11892,
+      "open_issues": 94,
+      "issue_ratio": 0.0079,
       "resp_hours": 225.5,
       "resp_samples": 14,
       "stars_per_day": 2.0
-    },
-    {
-      "full_name": "xming521/WeClone",
-      "score": 69.4,
-      "grade": "较活跃",
-      "breakdown": {
-        "growth": 0.505,
-        "responsiveness": 0.393,
-        "issue_health": 1.0,
-        "quality": 1.0
-      },
-      "stars": 18444,
-      "open_issues": 39,
-      "issue_ratio": 0.0021,
-      "resp_hours": 229.4,
-      "resp_samples": 7,
-      "stars_per_day": 2.5
     },
     {
       "full_name": "datawhalechina/llm-universe",
@@ -1833,12 +1816,29 @@
         "issue_health": 0.8,
         "quality": 1.0
       },
-      "stars": 14355,
+      "stars": 14356,
       "open_issues": 18,
       "issue_ratio": 0.0013,
       "resp_hours": 2341.3,
       "resp_samples": 3,
       "stars_per_day": 5.0
+    },
+    {
+      "full_name": "xming521/WeClone",
+      "score": 69.2,
+      "grade": "较活跃",
+      "breakdown": {
+        "growth": 0.497,
+        "responsiveness": 0.393,
+        "issue_health": 1.0,
+        "quality": 1.0
+      },
+      "stars": 18444,
+      "open_issues": 39,
+      "issue_ratio": 0.0021,
+      "resp_hours": 229.4,
+      "resp_samples": 7,
+      "stars_per_day": 2.5
     },
     {
       "full_name": "GoogleCloudPlatform/generative-ai",
@@ -1867,9 +1867,9 @@
         "issue_health": 0.4,
         "quality": 1.0
       },
-      "stars": 14046,
-      "open_issues": 1424,
-      "issue_ratio": 0.1014,
+      "stars": 14056,
+      "open_issues": 1456,
+      "issue_ratio": 0.1036,
       "resp_hours": null,
       "resp_samples": 0,
       "stars_per_day": 7.0
@@ -1901,7 +1901,7 @@
         "issue_health": 0.933,
         "quality": 1.0
       },
-      "stars": 12617,
+      "stars": 12618,
       "open_issues": 26,
       "issue_ratio": 0.0021,
       "resp_hours": 1648.9,
@@ -1909,28 +1909,11 @@
       "stars_per_day": 1.0
     },
     {
-      "full_name": "holaboss-ai/holaOS",
-      "score": 66.4,
-      "grade": "较活跃",
-      "breakdown": {
-        "growth": 0.542,
-        "responsiveness": 0.461,
-        "issue_health": 0.7,
-        "quality": 1.0
-      },
-      "stars": 11354,
-      "open_issues": 12,
-      "issue_ratio": 0.0011,
-      "resp_hours": 1109.5,
-      "resp_samples": 1,
-      "stars_per_day": 2.5
-    },
-    {
       "full_name": "microsoft/promptflow",
-      "score": 66.2,
+      "score": 66.0,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.43,
+        "growth": 0.422,
         "responsiveness": 0.349,
         "issue_health": 1.0,
         "quality": 1.0
@@ -1943,6 +1926,40 @@
       "stars_per_day": 0.5
     },
     {
+      "full_name": "aden-hive/hive",
+      "score": 65.7,
+      "grade": "较活跃",
+      "breakdown": {
+        "growth": 0.55,
+        "responsiveness": 0.548,
+        "issue_health": 0.525,
+        "quality": 1.0
+      },
+      "stars": 11194,
+      "open_issues": 1116,
+      "issue_ratio": 0.0997,
+      "resp_hours": 96.8,
+      "resp_samples": 63,
+      "stars_per_day": 2.5
+    },
+    {
+      "full_name": "holaboss-ai/holaOS",
+      "score": 65.4,
+      "grade": "较活跃",
+      "breakdown": {
+        "growth": 0.505,
+        "responsiveness": 0.461,
+        "issue_health": 0.7,
+        "quality": 1.0
+      },
+      "stars": 11326,
+      "open_issues": 12,
+      "issue_ratio": 0.0011,
+      "resp_hours": 1109.5,
+      "resp_samples": 1,
+      "stars_per_day": 2.0
+    },
+    {
       "full_name": "dair-ai/AI-Papers-of-the-Week",
       "score": 64.8,
       "grade": "较活跃",
@@ -1952,7 +1969,7 @@
         "issue_health": 0.517,
         "quality": 1.0
       },
-      "stars": 13386,
+      "stars": 13389,
       "open_issues": 1,
       "issue_ratio": 0.0001,
       "resp_hours": null,
@@ -1960,28 +1977,11 @@
       "stars_per_day": 3.0
     },
     {
-      "full_name": "aden-hive/hive",
-      "score": 64.4,
-      "grade": "较活跃",
-      "breakdown": {
-        "growth": 0.497,
-        "responsiveness": 0.548,
-        "issue_health": 0.525,
-        "quality": 1.0
-      },
-      "stars": 11186,
-      "open_issues": 1115,
-      "issue_ratio": 0.0997,
-      "resp_hours": 96.8,
-      "resp_samples": 63,
-      "stars_per_day": 2.25
-    },
-    {
       "full_name": "ai-shifu/ChatALL",
-      "score": 60.9,
+      "score": 60.8,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.189,
+        "growth": 0.181,
         "responsiveness": 0.374,
         "issue_health": 1.0,
         "quality": 1.0
@@ -1995,32 +1995,32 @@
     },
     {
       "full_name": "Lightning-AI/litgpt",
-      "score": 60.7,
+      "score": 60.5,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.399,
+        "growth": 0.392,
         "responsiveness": 0.19,
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 13770,
-      "open_issues": 366,
-      "issue_ratio": 0.0266,
+      "stars": 13769,
+      "open_issues": 369,
+      "issue_ratio": 0.0268,
       "resp_hours": 991.3,
       "resp_samples": 13,
       "stars_per_day": 1.5
     },
     {
       "full_name": "NirDiamant/Prompt_Engineering",
-      "score": 60.3,
+      "score": 60.2,
       "grade": "较活跃",
       "breakdown": {
-        "growth": 0.324,
+        "growth": 0.316,
         "responsiveness": 0.562,
         "issue_health": 0.55,
         "quality": 0.975
       },
-      "stars": 7940,
+      "stars": 7943,
       "open_issues": 3,
       "issue_ratio": 0.0004,
       "resp_hours": 0.2,
@@ -2037,7 +2037,7 @@
         "issue_health": 1.0,
         "quality": 1.0
       },
-      "stars": 12500,
+      "stars": 12498,
       "open_issues": 159,
       "issue_ratio": 0.0127,
       "resp_hours": 146.7,
@@ -2063,17 +2063,17 @@
     },
     {
       "full_name": "FlagOpen/FlagEmbedding",
-      "score": 56.6,
+      "score": 56.4,
       "grade": "一般",
       "breakdown": {
-        "growth": 0.384,
+        "growth": 0.376,
         "responsiveness": 0.367,
-        "issue_health": 0.549,
+        "issue_health": 0.547,
         "quality": 1.0
       },
-      "stars": 12365,
-      "open_issues": 943,
-      "issue_ratio": 0.0763,
+      "stars": 12373,
+      "open_issues": 946,
+      "issue_ratio": 0.0765,
       "resp_hours": 259.9,
       "resp_samples": 9,
       "stars_per_day": 3.0
