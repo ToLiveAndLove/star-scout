@@ -109,7 +109,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-11-30** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-01** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
@@ -117,19 +117,19 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 |---|---|---|---|---|
 | 1 | debpalash/VoiceStudio | 1015.0 | 0.52 | 爆发且健康 |
 | 2 | ifixai-ai/iFixAi | 263.0 | -0.24 | 爆发且健康 |
-| 3 | every-app/open-seo | 139.0 | 0.72 | 爆发且健康 |
-| 4 | t8y2/dbx | 124.0 | 0.6 | 爆发但issue积压 |
-| 5 | NVIDIA/SkillSpector | 119.25 | 1.04 | 爆发且健康 |
+| 3 | every-app/open-seo | 138.5 | 0.65 | 爆发且健康 |
+| 4 | t8y2/dbx | 124.5 | 1.15 | 爆发但issue积压 |
+| 5 | NVIDIA/SkillSpector | 122.5 | 1.21 | 爆发且健康 |
 
 ### ⚠️ 积压比榜（open issues / stars）
 
 | # | 仓库 | 积压比 | open issues | stars |
 |---|---|---|---|---|
-| 1 | maximhq/bifrost | 16.62% | 1679 | 10100 |
-| 2 | BasedHardware/omi | 10.36% | 1456 | 14056 |
-| 3 | pydantic/pydantic-ai | 10.26% | 2200 | 21440 |
-| 4 | aden-hive/hive | 9.97% | 1116 | 11194 |
-| 5 | langchain4j/langchain4j | 9.12% | 1227 | 13458 |
+| 1 | microsoft/agent-framework | 1162.82% | 907 | 78 |
+| 2 | maximhq/bifrost | 16.87% | 1710 | 10139 |
+| 3 | pydantic/pydantic-ai | 11.54% | 2478 | 21482 |
+| 4 | BasedHardware/omi | 10.36% | 1456 | 14056 |
+| 5 | aden-hive/hive | 9.97% | 1116 | 11194 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-11-30** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-01** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
 | 1 | lidge-jun/opencodex | **100.0** | 优质 | 44.0 | 4.2h | 0.63% |
 | 2 | MemTensor/MemOS | **100.0** | 优质 | 14.0 | 0.0h | 0.91% |
 | 3 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.1h | 0.34% |
-| 4 | jlcodes99/cockpit-tools | **99.3** | 优质 | 38.75 | 8.8h | 0.17% |
-| 5 | semantica-agi/semantica | **99.2** | 优质 | 23.5 | 9.4h | 0.97% |
+| 4 | semantica-agi/semantica | **99.2** | 优质 | 23.5 | 9.4h | 0.97% |
+| 5 | NVIDIA/SkillSpector | **99.0** | 优质 | 122.5 | 9.8h | 0.67% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
