@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-01** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-02** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 1015.0 | 0.52 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 263.0 | -0.24 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 990.5 | 0.62 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 258.25 | -0.09 | 爆发且健康 |
 | 3 | every-app/open-seo | 138.5 | 0.65 | 爆发且健康 |
 | 4 | t8y2/dbx | 124.5 | 1.15 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 122.5 | 1.21 | 爆发且健康 |
@@ -128,18 +128,18 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 1 | microsoft/agent-framework | 1162.82% | 907 | 78 |
 | 2 | maximhq/bifrost | 16.87% | 1710 | 10139 |
 | 3 | pydantic/pydantic-ai | 11.54% | 2478 | 21482 |
-| 4 | BasedHardware/omi | 10.36% | 1456 | 14056 |
-| 5 | aden-hive/hive | 9.97% | 1116 | 11194 |
+| 4 | BasedHardware/omi | 10.93% | 1539 | 14082 |
+| 5 | aden-hive/hive | 9.96% | 1116 | 11201 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
 | # | 仓库 | 响应时长 | open issues |
 |---|---|---|---|
-| 1 | datawhalechina/llm-universe | 2341.3h | 18 |
-| 2 | bentoml/OpenLLM | 1648.9h | 26 |
+| 1 | datawhalechina/llm-universe | 2341.3h | 19 |
+| 2 | bentoml/OpenLLM | 2290.1h | 26 |
 | 3 | tanweai/pua | 1383.0h | 3 |
 | 4 | holaboss-ai/holaOS | 1109.5h | 12 |
-| 5 | Lightning-AI/litgpt | 991.3h | 369 |
+| 5 | Lightning-AI/litgpt | 991.3h | 380 |
 
 > 星速 = 总星差/天数；积压比 ≥5% 视为积压；响应时长 = issue 首个非作者评论时间中位数（小时）。
 <!-- STAR_SCOUT_BOARD:END -->
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-01** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-02** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
-| 1 | lidge-jun/opencodex | **100.0** | 优质 | 44.0 | 4.2h | 0.63% |
-| 2 | MemTensor/MemOS | **100.0** | 优质 | 14.0 | 0.0h | 0.91% |
-| 3 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.1h | 0.34% |
-| 4 | semantica-agi/semantica | **99.2** | 优质 | 23.5 | 9.4h | 0.97% |
-| 5 | NVIDIA/SkillSpector | **99.0** | 优质 | 122.5 | 9.8h | 0.67% |
+| 1 | lidge-jun/opencodex | **100.0** | 优质 | 44.0 | 4.5h | 0.71% |
+| 2 | MemTensor/MemOS | **100.0** | 优质 | 14.0 | 0.0h | 0.84% |
+| 3 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.2h | 0.47% |
+| 4 | mrexodia/ida-pro-mcp | **100.0** | 优质 | 18.75 | 3.9h | 0.42% |
+| 5 | semantica-agi/semantica | **99.1** | 优质 | 23.0 | 9.7h | 1.00% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
