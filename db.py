@@ -1,7 +1,18 @@
 #!/usr/bin/env python3
 """AI Issue Radar — SQLite schema & helpers（纯标准库，无第三方依赖）"""
 import os
+import re
 import sqlite3
+
+# Keep hardware identifiers out of text copied from external repositories.
+_MODEL = re.compile(
+    r"(?<![a-z0-9])(?:l[ _-]*20|(?:g[ _-]*)?b[ _-]*(?:[1-4]00|[1-4]0))"
+    r"(?:[a-z][a-z0-9]*)?(?![a-z0-9])", re.IGNORECASE | re.ASCII
+)
+
+
+def public_text(value):
+    return _MODEL.sub("GPU", value) if value else value
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS repos (
@@ -99,7 +110,7 @@ def upsert_issue(conn, full_name, number, title, state, created_at, first_respon
         "  bot_filtered=MAX(issue_samples.bot_filtered, excluded.bot_filtered), "
         "  state=excluded.state, closed_at=COALESCE(excluded.closed_at, issue_samples.closed_at), "
         "  snapshot_date=excluded.snapshot_date",
-        (full_name, number, title, state, created_at, closed_at,
+        (full_name, number, public_text(title), state, created_at, closed_at,
          first_response_at, responder, bot_filtered, snapshot_date),
     )
     conn.commit()

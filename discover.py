@@ -89,7 +89,7 @@ def discover(cfg, limit):
             continue
         for r in data.get("items", []):
             fn = r["full_name"]
-            if fn in already or fn in found:
+            if fn in already or fn in found or db.public_text(fn) != fn:
                 continue
             if r.get("archived"):
                 continue
@@ -103,8 +103,8 @@ def discover(cfg, limit):
                 "forks": r.get("forks_count"),
                 "created_at": r.get("created_at"),
                 "pushed_at": r.get("pushed_at"),
-                "description": desc[:160],
-                "topics": rtopics,
+                "description": db.public_text(desc)[:160],
+                "topics": [t for t in rtopics if db.public_text(t) == t],
                 "topic": topic,
             }
         print(f"  [search] topic={topic} -> {len(data.get('items', []))} hits, "
