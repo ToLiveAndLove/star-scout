@@ -109,7 +109,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-13** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-14** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
@@ -117,17 +117,17 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 |---|---|---|---|---|
 | 1 | debpalash/VoiceStudio | 920.0 | 0.41 | 爆发且健康 |
 | 2 | ifixai-ai/iFixAi | 233.5 | -0.01 | 爆发且健康 |
-| 3 | every-app/open-seo | 132.0 | 0.66 | 爆发且健康 |
-| 4 | t8y2/dbx | 117.25 | 0.82 | 爆发但issue积压 |
-| 5 | NVIDIA/SkillSpector | 116.0 | 0.66 | 爆发且健康 |
+| 3 | every-app/open-seo | 131.5 | 0.67 | 爆发且健康 |
+| 4 | NVIDIA/SkillSpector | 116.0 | 0.69 | 爆发且健康 |
+| 5 | t8y2/dbx | 115.0 | 0.49 | 爆发但issue积压 |
 
 ### ⚠️ 积压比榜（open issues / stars）
 
 | # | 仓库 | 积压比 | open issues | stars |
 |---|---|---|---|---|
-| 1 | microsoft/agent-framework | 277.12% | 848 | 306 |
-| 2 | maximhq/bifrost | 16.87% | 1751 | 10379 |
-| 3 | pydantic/pydantic-ai | 13.33% | 2888 | 21661 |
+| 1 | microsoft/agent-framework | 252.49% | 861 | 341 |
+| 2 | maximhq/bifrost | 16.58% | 1729 | 10431 |
+| 3 | pydantic/pydantic-ai | 13.59% | 2948 | 21693 |
 | 4 | BasedHardware/omi | 11.46% | 1624 | 14172 |
 | 5 | aden-hive/hive | 10.13% | 1136 | 11219 |
 
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-13** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-14** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
-| 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 116.0 | 3.3h | 1.01% |
+| 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 116.0 | 4.5h | 0.98% |
 | 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.2h | 0.76% |
 | 3 | MemTensor/MemOS | **100.0** | 优质 | 14.0 | 0.0h | 0.89% |
 | 4 | lidge-jun/opencodex | **99.5** | 优质 | 41.5 | 8.0h | 0.83% |
-| 5 | mrexodia/ida-pro-mcp | **99.2** | 优质 | 17.0 | 3.1h | 0.43% |
+| 5 | mrexodia/ida-pro-mcp | **99.1** | 优质 | 17.0 | 3.1h | 0.43% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
