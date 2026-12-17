@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-16** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-17** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 900.0 | 0.94 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 221.75 | -0.03 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 879.5 | 0.43 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 210.0 | -0.01 | 爆发且健康 |
 | 3 | every-app/open-seo | 130.75 | 0.56 | 爆发且健康 |
 | 4 | t8y2/dbx | 117.25 | 1.36 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 115.75 | 0.7 | 爆发且健康 |
@@ -129,7 +129,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | maximhq/bifrost | 17.16% | 1797 | 10472 |
 | 3 | elizaOS/eliza | 14.70% | 2939 | 19989 |
 | 4 | pydantic/pydantic-ai | 13.60% | 2956 | 21730 |
-| 5 | BasedHardware/omi | 11.37% | 1613 | 14184 |
+| 5 | BasedHardware/omi | 11.44% | 1624 | 14193 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-16** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-17** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
 | 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 115.75 | 3.6h | 1.01% |
-| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.2h | 0.81% |
-| 3 | MemTensor/MemOS | **100.0** | 优质 | 13.5 | 0.0h | 0.89% |
+| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.2h | 0.82% |
+| 3 | MemTensor/MemOS | **100.0** | 优质 | 13.0 | 0.0h | 0.85% |
 | 4 | opensandbox-group/OpenSandbox | **99.0** | 优质 | 25.0 | 10.2h | 1.63% |
-| 5 | semantica-agi/semantica | **99.0** | 优质 | 19.75 | 10.1h | 1.05% |
+| 5 | semantica-agi/semantica | **99.0** | 优质 | 19.5 | 10.1h | 1.07% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
