@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-18** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-19** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 879.5 | 0.43 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 210.0 | -0.01 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 859.0 | 0.45 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 205.25 | -0.03 | 爆发且健康 |
 | 3 | every-app/open-seo | 130.0 | 0.45 | 爆发且健康 |
 | 4 | t8y2/dbx | 119.5 | 1.36 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 115.5 | 0.56 | 爆发且健康 |
@@ -129,7 +129,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | elizaOS/eliza | 25.28% | 5053 | 19990 |
 | 3 | maximhq/bifrost | 17.37% | 1827 | 10519 |
 | 4 | pydantic/pydantic-ai | 13.31% | 2895 | 21757 |
-| 5 | BasedHardware/omi | 11.44% | 1624 | 14193 |
+| 5 | BasedHardware/omi | 11.39% | 1617 | 14202 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
@@ -139,7 +139,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | bentoml/OpenLLM | 2290.1h | 27 |
 | 3 | tanweai/pua | 1383.0h | 3 |
 | 4 | nidhinjs/prompt-master | 1356.9h | 39 |
-| 5 | holaboss-ai/holaOS | 1109.5h | 12 |
+| 5 | holaboss-ai/holaOS | 1109.5h | 11 |
 
 > 星速 = 总星差/天数；积压比 ≥5% 视为积压；响应时长 = issue 首个非作者评论时间中位数（小时）。
 <!-- STAR_SCOUT_BOARD:END -->
@@ -148,13 +148,13 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-18** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-19** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
 | 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 115.5 | 3.7h | 1.08% |
-| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.2h | 0.82% |
-| 3 | MemTensor/MemOS | **100.0** | 优质 | 13.0 | 0.0h | 0.85% |
+| 2 | MemTensor/MemOS | **100.0** | 优质 | 13.0 | 0.0h | 1.30% |
+| 3 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.0h | 0.92% |
 | 4 | opensandbox-group/OpenSandbox | **99.4** | 优质 | 25.0 | 8.5h | 1.78% |
 | 5 | semantica-agi/semantica | **99.0** | 优质 | 19.5 | 10.1h | 1.07% |
 
