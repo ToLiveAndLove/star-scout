@@ -109,7 +109,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-21** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-22** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
@@ -117,18 +117,18 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 |---|---|---|---|---|
 | 1 | debpalash/VoiceStudio | 879.5 | 1.15 | 爆发且健康 |
 | 2 | ifixai-ai/iFixAi | 200.5 | -0.04 | 爆发且健康 |
-| 3 | every-app/open-seo | 127.5 | 0.53 | 爆发且健康 |
-| 4 | t8y2/dbx | 117.25 | 0.64 | 爆发但issue积压 |
-| 5 | NVIDIA/SkillSpector | 115.0 | 0.45 | 爆发且健康 |
+| 3 | every-app/open-seo | 125.0 | 0.52 | 爆发且健康 |
+| 4 | t8y2/dbx | 119.5 | 1.09 | 爆发但issue积压 |
+| 5 | NVIDIA/SkillSpector | 114.5 | 0.92 | 爆发且健康 |
 
 ### ⚠️ 积压比榜（open issues / stars）
 
 | # | 仓库 | 积压比 | open issues | stars |
 |---|---|---|---|---|
-| 1 | microsoft/agent-framework | 191.22% | 828 | 433 |
-| 2 | elizaOS/eliza | 32.89% | 6578 | 19997 |
-| 3 | maximhq/bifrost | 17.50% | 1847 | 10552 |
-| 4 | pydantic/pydantic-ai | 13.32% | 2904 | 21806 |
+| 1 | microsoft/agent-framework | 186.03% | 839 | 451 |
+| 2 | elizaOS/eliza | 46.83% | 9367 | 20002 |
+| 3 | maximhq/bifrost | 17.54% | 1859 | 10598 |
+| 4 | pydantic/pydantic-ai | 14.01% | 3063 | 21864 |
 | 5 | BasedHardware/omi | 11.24% | 1598 | 14214 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-21** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-22** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
-| 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 115.0 | 5.4h | 1.16% |
+| 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 114.5 | 5.7h | 1.19% |
 | 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 1.5h | 1.13% |
 | 3 | MemTensor/MemOS | **100.0** | 优质 | 13.0 | 0.0h | 1.33% |
-| 4 | opensandbox-group/OpenSandbox | **99.4** | 优质 | 24.75 | 8.5h | 1.95% |
-| 5 | semantica-agi/semantica | **99.0** | 优质 | 19.5 | 10.1h | 1.08% |
+| 4 | opensandbox-group/OpenSandbox | **99.4** | 优质 | 24.5 | 8.5h | 1.91% |
+| 5 | jlcodes99/cockpit-tools | **99.4** | 优质 | 41.5 | 8.4h | 0.32% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
