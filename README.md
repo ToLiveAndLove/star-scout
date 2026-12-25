@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-24** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-25** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 900.0 | 1.31 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 198.75 | -0.22 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 879.5 | 0.58 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 197.0 | -0.07 | 爆发且健康 |
 | 3 | every-app/open-seo | 124.25 | 0.73 | 爆发且健康 |
 | 4 | t8y2/dbx | 117.25 | 0.9 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 112.75 | 0.89 | 爆发且健康 |
@@ -129,7 +129,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | elizaOS/eliza | 58.05% | 11616 | 20009 |
 | 3 | maximhq/bifrost | 17.80% | 1894 | 10641 |
 | 4 | pydantic/pydantic-ai | 14.34% | 3141 | 21901 |
-| 5 | BasedHardware/omi | 12.14% | 1728 | 14231 |
+| 5 | BasedHardware/omi | 12.40% | 1766 | 14245 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
@@ -148,13 +148,13 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-24** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-25** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
 | 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 112.75 | 6.0h | 1.23% |
-| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 1.5h | 1.17% |
-| 3 | MemTensor/MemOS | **100.0** | 优质 | 13.0 | 0.0h | 1.33% |
+| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 1.5h | 1.24% |
+| 3 | MemTensor/MemOS | **100.0** | 优质 | 13.0 | 0.0h | 1.37% |
 | 4 | langbot-app/LangBot | **99.4** | 优质 | 19.0 | 8.6h | 0.41% |
 | 5 | jlcodes99/cockpit-tools | **99.4** | 优质 | 42.5 | 8.2h | 0.33% |
 
