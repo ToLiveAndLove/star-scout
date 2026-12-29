@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-28** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-29** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 859.0 | 0.48 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 193.25 | -0.05 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 853.5 | 0.72 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 189.5 | -0.04 | 爆发且健康 |
 | 3 | every-app/open-seo | 123.5 | 0.61 | 爆发且健康 |
 | 4 | t8y2/dbx | 113.75 | 0.65 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 110.25 | 0.89 | 爆发且健康 |
@@ -129,13 +129,13 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | elizaOS/eliza | 58.44% | 11699 | 20019 |
 | 3 | maximhq/bifrost | 18.14% | 1944 | 10715 |
 | 4 | pydantic/pydantic-ai | 14.65% | 3221 | 21983 |
-| 5 | BasedHardware/omi | 11.14% | 1588 | 14257 |
+| 5 | BasedHardware/omi | 11.73% | 1675 | 14285 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
 | # | 仓库 | 响应时长 | open issues |
 |---|---|---|---|
-| 1 | datawhalechina/llm-universe | 2341.3h | 21 |
+| 1 | datawhalechina/llm-universe | 2341.3h | 22 |
 | 2 | bentoml/OpenLLM | 2290.1h | 26 |
 | 3 | tanweai/pua | 1383.0h | 3 |
 | 4 | nidhinjs/prompt-master | 1356.9h | 39 |
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-28** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-29** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
-| 1 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 1.5h | 1.24% |
-| 2 | MemTensor/MemOS | **100.0** | 优质 | 12.75 | 0.0h | 1.38% |
+| 1 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 1.5h | 1.27% |
+| 2 | MemTensor/MemOS | **100.0** | 优质 | 12.5 | 0.0h | 1.51% |
 | 3 | jlcodes99/cockpit-tools | **99.8** | 优质 | 43.75 | 7.0h | 0.31% |
-| 4 | NVIDIA/SkillSpector | **99.4** | 优质 | 110.25 | 5.4h | 1.26% |
-| 5 | langbot-app/LangBot | **99.4** | 优质 | 19.25 | 8.4h | 0.53% |
+| 4 | langbot-app/LangBot | **99.4** | 优质 | 19.25 | 8.4h | 0.53% |
+| 5 | NVIDIA/SkillSpector | **99.2** | 优质 | 110.25 | 5.4h | 1.26% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
