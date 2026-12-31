@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2026-12-30** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2026-12-31** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 853.5 | 0.72 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 189.5 | -0.04 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 848.0 | 0.64 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 189.25 | -0.02 | 爆发且健康 |
 | 3 | every-app/open-seo | 123.5 | 0.66 | 爆发且健康 |
 | 4 | t8y2/dbx | 115.0 | 1.57 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 111.0 | 1.36 | 爆发且健康 |
@@ -129,16 +129,16 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | elizaOS/eliza | 58.79% | 11773 | 20027 |
 | 3 | maximhq/bifrost | 18.75% | 2016 | 10752 |
 | 4 | pydantic/pydantic-ai | 15.14% | 3331 | 22008 |
-| 5 | BasedHardware/omi | 11.73% | 1675 | 14285 |
+| 5 | BasedHardware/omi | 11.88% | 1698 | 14296 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
 | # | 仓库 | 响应时长 | open issues |
 |---|---|---|---|
 | 1 | datawhalechina/llm-universe | 2341.3h | 22 |
-| 2 | bentoml/OpenLLM | 2290.1h | 26 |
-| 3 | tanweai/pua | 1383.0h | 4 |
-| 4 | nidhinjs/prompt-master | 1356.9h | 39 |
+| 2 | bentoml/OpenLLM | 2290.1h | 27 |
+| 3 | nidhinjs/prompt-master | 2120.9h | 39 |
+| 4 | tanweai/pua | 1383.0h | 4 |
 | 5 | holaboss-ai/holaOS | 1109.5h | 11 |
 
 > 星速 = 总星差/天数；积压比 ≥5% 视为积压；响应时长 = issue 首个非作者评论时间中位数（小时）。
@@ -148,13 +148,13 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2026-12-30** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2026-12-31** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
 | 1 | NVIDIA/SkillSpector | **100.0** | 优质 | 111.0 | 5.7h | 1.24% |
-| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 1.5h | 1.27% |
-| 3 | MemTensor/MemOS | **100.0** | 优质 | 12.5 | 0.0h | 1.51% |
+| 2 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.3h | 1.23% |
+| 3 | MemTensor/MemOS | **100.0** | 优质 | 12.25 | 0.0h | 1.54% |
 | 4 | jlcodes99/cockpit-tools | **100.0** | 优质 | 44.0 | 5.5h | 0.41% |
 | 5 | opensandbox-group/OpenSandbox | **99.6** | 优质 | 24.0 | 7.6h | 2.06% |
 
