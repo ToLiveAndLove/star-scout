@@ -109,14 +109,14 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 📊 信号排行榜（每日自动更新）
 
 <!-- STAR_SCOUT_BOARD:START -->
-数据截至 **2027-01-01** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
+数据截至 **2027-01-02** · 完整图表看板见仓库 `docs/index.html`（GitHub Pages）
 
 ### 🔥 星速榜（星/天，需 ≥2 天快照）
 
 | # | 仓库 | 星速(天) | 加速度 | 信号 |
 |---|---|---|---|---|
-| 1 | debpalash/VoiceStudio | 848.0 | 0.64 | 爆发且健康 |
-| 2 | ifixai-ai/iFixAi | 189.25 | -0.02 | 爆发且健康 |
+| 1 | debpalash/VoiceStudio | 813.0 | 0.59 | 爆发且健康 |
+| 2 | ifixai-ai/iFixAi | 189.0 | -0.02 | 爆发且健康 |
 | 3 | every-app/open-seo | 123.0 | 0.45 | 爆发且健康 |
 | 4 | t8y2/dbx | 117.25 | 2.07 | 爆发但issue积压 |
 | 5 | NVIDIA/SkillSpector | 112.75 | 1.02 | 爆发且健康 |
@@ -129,7 +129,7 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 | 2 | elizaOS/eliza | 58.79% | 11775 | 20028 |
 | 3 | maximhq/bifrost | 18.81% | 2030 | 10792 |
 | 4 | pydantic/pydantic-ai | 15.29% | 3369 | 22030 |
-| 5 | BasedHardware/omi | 11.88% | 1698 | 14296 |
+| 5 | BasedHardware/omi | 12.27% | 1755 | 14309 |
 
 ### 🐢 响应最慢榜（首个非作者评论中位数）
 
@@ -148,15 +148,15 @@ python3 maintain.py reset-responses  # 作废历史响应数据，按新逻辑�
 ## 🏆 值得跟踪 Top N（每日自动更新）
 
 <!-- STAR_SCOUT_TOP:START -->
-数据截至 **2027-01-01** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
+数据截至 **2027-01-02** · 评分 = 0.25·发展 + 0.30·响应 + 0.20·issue健康 + 0.25·社区认可
 
 | # | 仓库 | 评分 | 评级 | 星速(天) | 响应时长 | 积压比 |
 |---|---|---|---|---|---|---|
-| 1 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.3h | 1.23% |
-| 2 | MemTensor/MemOS | **100.0** | 优质 | 12.25 | 0.0h | 1.54% |
+| 1 | The-PR-Agent/pr-agent | **100.0** | 优质 | 18.0 | 2.2h | 1.25% |
+| 2 | MemTensor/MemOS | **100.0** | 优质 | 12.0 | 0.0h | 1.55% |
 | 3 | NVIDIA/SkillSpector | **99.9** | 优质 | 112.75 | 4.7h | 1.31% |
-| 4 | opensandbox-group/OpenSandbox | **99.4** | 优质 | 23.75 | 8.6h | 2.01% |
-| 5 | jlcodes99/cockpit-tools | **99.4** | 优质 | 44.0 | 8.4h | 0.41% |
+| 4 | debpalash/VoiceStudio | **99.7** | 优质 | 813.0 | 1.5h | 0.02% |
+| 5 | opensandbox-group/OpenSandbox | **99.4** | 优质 | 23.75 | 8.6h | 2.01% |
 
 > 发展=星速+近期提交活跃；响应=issue 首个非作者评论中位数；issue健康=积压比适中；社区认可=星标对数。缺数据取中性，避免冷启动一票否决。
 <!-- STAR_SCOUT_TOP:END -->
